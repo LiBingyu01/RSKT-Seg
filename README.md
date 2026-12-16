@@ -4,8 +4,7 @@
 **⭐Accepted to AAAI 2026 Oral⭐**
 
 > [!IMPORTANT]
-> 🚀 **News (AAAI 2027):** Check out our follow-up work **[Pi-Seg & OVRSISBench V2](https://arxiv.org/abs/2604.15652)** (*Towards Realistic Open-Vocabulary Remote Sensing Segmentation: Benchmark and Baseline*)! We significantly expand the benchmark scale and introduce a stronger baseline — code, weights, and dataset are available at 👉 **[LiBingyu01/Pi-Seg](https://github.com/LiBingyu01/Pi-Seg)**.
-
+> 🚀 **News (AAAI 2027):** Check out our follow-up work **[Pi-Seg & GlobalRSOV95K](https://arxiv.org/abs/2604.15652)** (*Perturbation-Regularized Open-Vocabulary Remote Sensing Segmentation with Unified Multi-Domain Evaluation*)! Beyond single-source `OVRSISBench`, we introduce a unified multi-source protocol covering **170K+ images and 122 categories across 10 downstream datasets** — code, weights, and benchmark are available at 👉 **[LiBingyu01/Pi-Seg](https://github.com/LiBingyu01/Pi-Seg)**.
 
 [![Paper](https://img.shields.io/badge/ArXiv-2509.12040-red?style=flat-square)](https://arxiv.org/pdf/2509.12040.pdf) &nbsp;&nbsp;&nbsp;&nbsp;
 [![AAAI 2026](https://img.shields.io/badge/AAAI-2026-blue?style=flat-square)](https://ojs.aaai.org/index.php/AAAI/article/view/37521)
