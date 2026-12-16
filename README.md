@@ -136,15 +136,29 @@ After you prepare all the datasets and pretrained files:
 - For the Cost Map Visualization please use ```RSKT_Seg\visualize_corr.py```.
 
 
-## Cite our paper
-```
-@article{li2025exploring,
-  title={Exploring Efficient Open-Vocabulary Segmentation in the Remote Sensing},
-  author={Li, Bingyu and Dong, Haocheng and Zhang, Da and Zhao, Zhiyuan and Gao, Junyu and Li, Xuelong},
-  journal={arXiv preprint arXiv:2509.12040},
-  year={2025}
+## 📖 Citation
+
+If you find **OVRSISBench** or **RSKT-Seg** useful in your research, please consider citing our **AAAI 2026 (Oral)** paper and our **AAAI 2027** follow-up work (**Pi-Seg / OVRSISBench V2**):
+
+```bibtex
+@inproceedings{li2026exploring,
+  title={Exploring efficient open-vocabulary segmentation in the remote sensing},
+  author={Li, Bingyu and Dong, Haocheng and Zhang, Da and Zhao, Zhiyuan and Sun, Hao and Gao, Junyu},
+  booktitle={Proceedings of the AAAI Conference on Artificial Intelligence},
+  volume={40},
+  number={8},
+  pages={5982--5991},
+  year={2026}
 }
-```
+
+@inproceedings{li2027towards,
+  title={Towards realistic open-vocabulary remote sensing segmentation: Benchmark and baseline},
+  author={Li, Bingyu and Huo, Tao and Dong, Haocheng and Zhang, Da and Zhao, Zhiyuan and Gao, Junyu and Li, Xuelong},
+  booktitle={Proceedings of the AAAI Conference on Artificial Intelligence},
+  year={2027}
+}
+
+
 
 ## Acknowledgement
 We sincerely appreciate the invaluable contributions of numerous open-source projects and datasets that have supported our work, including but not limited to [DETECTRON2](https://github.com/facebookresearch/detectron2), [CAT-SEG](https://github.com/cvlab-kaist/CAT-Seg), [SAMRS](https://github.com/ViTAE-Transformer/SAMRS), [GSNET](https://github.com/yecy749/GSNet), [LoveDA](https://github.com/Junjue-Wang/LoveDA](https://github.com/yecy749/GSNet?tab=readme-ov-file)), [OVRS](https://github.com/caoql98/OVRS))
