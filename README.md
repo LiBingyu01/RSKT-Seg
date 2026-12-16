@@ -151,13 +151,16 @@ If you find **OVRSISBench** or **RSKT-Seg** useful in your research, please cons
   year={2026}
 }
 
-@inproceedings{li2027towards,
-  title={Towards realistic open-vocabulary remote sensing segmentation: Benchmark and baseline},
-  author={Li, Bingyu and Huo, Tao and Dong, Haocheng and Zhang, Da and Zhao, Zhiyuan and Gao, Junyu and Li, Xuelong},
-  booktitle={Proceedings of the AAAI Conference on Artificial Intelligence},
-  year={2027}
+@misc{li2026perturbation,
+  title={Perturbation-Regularized Open-Vocabulary Remote Sensing Segmentation with Unified Multi-Domain Evaluation},
+  author={Bingyu Li and Tao Huo and Haocheng Dong and Da Zhang and Zhiyuan Zhao and Junyu Gao and Xuelong Li},
+  year={2026},
+  eprint={2604.15652},
+  archivePrefix={arXiv},
+  primaryClass={cs.CV},
+  url={https://arxiv.org/abs/2604.15652}
 }
-
+```
 
 
 ## Acknowledgement
