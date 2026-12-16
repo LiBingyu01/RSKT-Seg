@@ -3,6 +3,10 @@
 # Exploring Efficient Open-Vocabulary Segmentation in the Remote Sensing
 **⭐Accepted to AAAI 2026 Oral⭐**
 
+> [!IMPORTANT]
+> 🚀 **News (AAAI 2027):** Check out our follow-up work **[Pi-Seg & OVRSISBench V2](https://arxiv.org/abs/2604.15652)** (*Towards Realistic Open-Vocabulary Remote Sensing Segmentation: Benchmark and Baseline*)! We significantly expand the benchmark scale and introduce a stronger baseline — code, weights, and dataset are available at 👉 **[LiBingyu01/Pi-Seg](https://github.com/LiBingyu01/Pi-Seg)**.
+
+
 [![Paper](https://img.shields.io/badge/ArXiv-2509.12040-red?style=flat-square)](https://arxiv.org/pdf/2509.12040.pdf) &nbsp;&nbsp;&nbsp;&nbsp;
 [![AAAI 2026](https://img.shields.io/badge/AAAI-2026-blue?style=flat-square)](https://ojs.aaai.org/index.php/AAAI/article/view/37521)
 
