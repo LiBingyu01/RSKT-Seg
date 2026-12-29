@@ -16,15 +16,18 @@
 
 </div>
 
-## 📢 Clarification Regarding the arXiv Revision
+## 📢 Errata & Revision Notice (arXiv Extended Version)
 
-We would like to clarify that several descriptions and auxiliary results included in the appendix of an earlier arXiv version of **RSKT-Seg** were not presented with sufficient clarity and may have caused misunderstanding. After carefully rechecking the manuscript, we have updated the arXiv version to correct these issues and improve the corresponding explanations.
+To ensure accuracy, clarity, and reproducibility, we have audited and updated the arXiv extended version (`arXiv:2509.12040`) to address several inconsistencies and errors present in earlier drafts:
 
-We have also carefully reviewed the parameter-counting concern raised in [Issue #24](https://github.com/LiBingyu01/RSKT-Seg/issues/24). The reported parameter statistics have been recalculated and corrected in the latest arXiv revision, and the relevant counting convention has been clarified to avoid further ambiguity.
+1. **Model Parameter Count (Appendix Table 8, see [Issue #24](https://github.com/LiBingyu01/RSKT-Seg/issues/24)):**
+   - The `296.15M` reported in an earlier arXiv appendix omitted part of the active encoder parameters. We have recalculated and updated the active parameter count (excluding the unused RemoteCLIP text encoder) to **`334.62M`** (~`398M` if the full RemoteCLIP checkpoint including its unused text branch is counted). Please refer to this corrected value and counting convention for efficiency comparisons.
+2. **Removal of Inconsistent Appendix Per-Class Tables (Earlier arXiv Drafts):**
+   - The per-class mIoU tables (iSAID / Vaihingen) in earlier arXiv drafts were inconsistent with the main benchmark results (Table 1) and contained erroneous/unverified entries introduced across earlier manuscript iterations. To avoid misleading comparisons, we have removed those tables in the latest arXiv revision.
+3. **Alignment of Ablation Study Results (Table 2 & Table 3):**
+   - During manuscript migration across earlier submission versions, overlapping configurations in Table 3 were misaligned with Table 2 due to inconsistent experimental records. In the updated arXiv version, Table 3 has been strictly corrected and aligned with the unmodified Table 2 results (`Base`: `46.42 / 51.51 / 60.23`, `+RS-DINO`: `47.47 / 54.11 / 62.16`, `+rotate+RS-DINO`: `48.72 / 54.70 / 62.56`, `+rotate+RS-DINO+RCLIP`: `48.76 / 54.94 / 63.11`). The main conclusions regarding the effectiveness of RS-DINO remain unchanged.
 
-These revisions are limited to the appendix and supplementary content of the earlier arXiv manuscript. They do **not** alter the peer-reviewed AAAI 2026 paper, its main experimental results, or its conclusions. For the peer-reviewed main paper, please refer to the official AAAI 2026 version; for the corrected supplementary information, please refer to the latest arXiv version.
-
-We sincerely apologize for any confusion caused by the earlier arXiv version and greatly appreciate the community’s careful feedback, which has helped us improve the accuracy and transparency of this work.
+We sincerely apologize for any confusion caused by these earlier discrepancies and greatly appreciate the community's careful feedback. Please refer to the latest arXiv revision and this repository for the most accurate details.
 
 
 > **Note**  
@@ -37,6 +40,7 @@ We sincerely apologize for any confusion caused by the earlier arXiv version and
 - [x] 2025/9/18: release the trained weight.
 - [x] 2026/6/30: move Pi-Seg to https://github.com/LiBingyu01/Pi-Seg, enjoy.
 - [x] 2026/10/22: submit the open-sourced dataset in huggingface. (already in Baidu Netdisk [OVSISBench](https://pan.baidu.com/s/1eXPwAbXRIecuy0-ZR6u0-Q?pwd=USTC) )
+- [x] 2026/12/29: updated the arXiv revision & errata notice (parameter count per Issue #24, removal of inconsistent appendix per-class tables, and Table 3 alignment with Table 2).
 
 ## 🚩 TO DO​
 
@@ -67,7 +71,7 @@ Extensive experiments on the benchmark show that RSKT-Seg consistently outperfor
 | SED | 8.60 | 180.76 | 89.59 |
 | Cat-Seg | 9.60 | **154.29** | 127.55 |
 | OVRS | 18.53 | 154.32 | 127.57 |
-| RSKT-Seg | **7.96** | 334.62M | **59.89** | 
+| RSKT-Seg | **7.96** | 334.62 | **59.89** | 
 
 ## Prepare *open-sourced* datasets
 We have expanded the existing dataset from before to form a more comprehensive dataset evaluation.
